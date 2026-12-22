@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>제품 문의 | Lumora Health KR</title>
+<link rel="alternate" hreflang="en" href="../us/contact.html">
+<link rel="stylesheet" href="../assets/style.css">
+<!-- ① 실습 설정 -->
+<script src="../assets/config.js"></script>
+<!-- ② 서버(CMS)가 렌더링하는 페이지 정보: dataLayer 값의 출처 -->
+<script>window.PAGE_META = { page_type: "contact", page_category: "contact", site: "kr" };</script>
+<!-- ③ Consent 기본값 → page_context push → GTM 로드 (순서 중요) -->
+<script src="../assets/head.js"></script>
+</head>
+<body class="site-kr">
+<div class="sandbox-notice">⚠ 실습용 가상 사이트입니다. 실제 기업·제품과 무관하며 입력값은 어디에도 전송되지 않습니다.</div>
+<header class="site-header">
+  <a class="logo" href="index.html" data-nav-id="logo" data-nav-level="0">LUMORA<span>HEALTH</span></a>
+  <nav class="gnb" aria-label="main">
+    <ul>
+      <li class="gnb-item"><button type="button" aria-expanded="false" data-nav-id="products" data-nav-level="1">제품</button><ul class="sub"><li><a href="products/ultrasound.html" data-nav-id="ultrasound" data-nav-level="2">초음파</a></li><li><a href="products/radiography.html" data-nav-id="radiography" data-nav-level="2">디지털 엑스레이</a></li></ul></li>
+      <li class="gnb-item"><a href="resources.html" data-nav-id="resources" data-nav-level="1">자료실</a></li>
+      <li class="gnb-item"><a href="news.html" data-nav-id="news" data-nav-level="1">뉴스·이벤트</a></li>
+      <li class="gnb-item"><a href="https://support.example.com/" data-nav-id="support" data-nav-level="1">고객지원</a></li>
+      <li class="gnb-item"><a class="btn primary sm" href="contact.html" data-nav-id="contact" data-nav-level="1" data-cta-id="contact_cta" data-cta-location="gnb">문의하기</a></li>
+    </ul>
+  </nav>
+  <div class="utils">
+    <button type="button" class="search-toggle" aria-label="검색">🔍</button>
+    <button type="button" class="login-toggle" data-label-in="로그인(데모)" data-label-out="로그아웃(데모)">로그인(데모)</button>
+    <a class="country" href="../us/contact.html" hreflang="en">🌐 United States (English)</a>
+    <button type="button" class="burger" aria-label="menu">☰</button>
+  </div>
+  <form class="search-layer" action="search.html" method="get" role="search">
+    <input type="search" name="q" placeholder="무엇을 찾으세요?"><button class="btn primary" type="submit">검색</button>
+  </form>
+</header>
+<main>
+<section class="page-head wrap"><h1>제품 문의</h1><p>제품 상담, 데모, 견적, 서비스 문의를 남겨주세요.</p></section>
+<section class="wrap narrow"><form id="contact-form" novalidate>
+<div class="row"><label class="field"><span>이름 <i>*</i></span><input name="name" required></label></div>
+<div class="row"><label class="field"><span>이메일 <i>*</i></span><input type="email" name="email" required></label><label class="field"><span>연락처</span><input type="tel" name="phone"></label></div>
+<div class="row"><label class="field"><span>병원/기관명 <i>*</i></span><input name="organization" required></label><label class="field"><span>기관 유형 <i>*</i></span><select name="org_type" required><option value="">선택하세요</option><option value="hospital">종합병원</option><option value="clinic">의원</option><option value="dealer">대리점</option><option value="other">기타</option></select></label></div>
+<div class="row"><label class="field"><span>문의 유형 <i>*</i></span><select name="inquiry_type" required><option value="">선택하세요</option><option value="demo_request">데모 요청</option><option value="quote_request">견적 문의</option><option value="service">서비스/A·S</option><option value="other">기타</option></select></label><label class="field"><span>관심 제품</span><select name="product_interest"><option value="">선택하세요</option><option value="lux-u20">LUX U20</option><option value="lux-w10">LUX W10</option><option value="lux-p5">LUX P5</option><option value="lux-dr85">LUX DR85</option><option value="lux-m85">LUX M85</option></select></label></div>
+<label class="field"><span>문의 내용</span><textarea name="message" rows="5"></textarea></label>
+<label class="chk field"><input type="checkbox" name="privacy_agree" required> [필수] 개인정보 수집·이용에 동의합니다.</label>
+<label class="chk"><input type="checkbox" name="marketing_agree"> [선택] 마케팅 정보 수신에 동의합니다.</label>
+<button class="btn primary" type="submit">문의 보내기</button>
+</form></section>
+<script>/* ?type=demo_request 로 들어오면 문의유형 자동 선택 */(function(){var v=new URLSearchParams(location.search).get('type');var s=document.querySelector('[name=inquiry_type]');if(v&&s)s.value=v;})();</script>
+</main>
+<footer class="site-footer">
+  <div class="cols">
+    <div><b>제품</b><a href="products/ultrasound.html">초음파</a><a href="products/radiography.html">디지털 엑스레이</a></div>
+    <div><b>자료실</b><a href="resources.html">자료실</a><a href="news.html">뉴스·이벤트</a><a href="contact.html">문의하기</a></div>
+    <div><b>패밀리 사이트</b><a href="https://imaging.example.com/">Lumora Imaging</a><a href="https://vet.example.com/">Lumora Vet</a><a href="https://academy.example.org/">Lumora Academy</a></div>
+    <div class="nl"><b>뉴스레터 구독</b><p>신제품·학술 소식을 이메일로 받아보세요.</p><form class="newsletter-form" data-async novalidate><label class="field"><span class="sr">이메일</span><input type="email" name="email" placeholder="email@example.com" required></label><label class="chk field"><input type="checkbox" name="agree" required> [필수] 개인정보 수집·이용에 동의합니다.</label><button class="btn primary" type="submit">구독하기</button></form></div>
+  </div>
+  <div class="legal">
+    <a href="privacy.html">개인정보처리방침</a><a href="#">이용약관</a><a href="#" data-open-consent>쿠키 설정</a>
+    <span class="social"><a href="https://www.linkedin.com/">in</a><a href="https://www.youtube.com/">▶</a><a href="https://x.com/">𝕏</a></span>
+    <p>© 2026 Lumora Health (가상 브랜드 · 태깅 실습용)</p>
+  </div>
+</footer>
+<div class="consent-banner" hidden role="dialog" aria-label="cookie consent">
+  <p>루모라헬스와 파트너사는 쿠키 및 유사 기술을 사용합니다. 필수 쿠키는 항상 사용되며, 분석(Google Analytics) 및 광고 쿠키는 동의한 경우에만 사용됩니다.</p><div class="btns"><button type="button" class="btn ghost" data-consent="deny_all">거부</button><button type="button" class="btn ghost" data-consent="open_settings">설정</button><button type="button" class="btn primary" data-consent="accept_all">모두 동의</button></div>
+</div>
+<div class="consent-modal modal" hidden role="dialog">
+  <div class="modal-box">
+    <h2>쿠키 설정</h2>
+    <p class="gpc-note" hidden></p>
+    <label class="chk"><input type="checkbox" checked disabled> 필수 쿠키 (항상 사용)</label>
+    <label class="chk"><input type="checkbox" name="c_analytics"> 분석 쿠키</label>
+    <label class="chk"><input type="checkbox" name="c_ads"> 광고·마케팅 쿠키</label>
+    <button type="button" class="btn primary" data-consent="save_settings">저장</button>
+  </div>
+</div>
+<script src="../assets/site.js"></script>
+</body>
+</html>

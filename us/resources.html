@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Resources | Lumora Health US</title>
+<link rel="alternate" hreflang="ko" href="../kr/resources.html">
+<link rel="stylesheet" href="../assets/style.css">
+<!-- ① 실습 설정 -->
+<script src="../assets/config.js"></script>
+<!-- ② 서버(CMS)가 렌더링하는 페이지 정보: dataLayer 값의 출처 -->
+<script>window.PAGE_META = { page_type: "resource", page_category: "resources", site: "us" };</script>
+<!-- ③ Consent 기본값 → page_context push → GTM 로드 (순서 중요) -->
+<script src="../assets/head.js"></script>
+</head>
+<body class="site-us">
+<div class="sandbox-notice">⚠ Training sandbox. Fictional brand, not affiliated with any real company. Form data is never sent anywhere.</div>
+<header class="site-header">
+  <a class="logo" href="index.html" data-nav-id="logo" data-nav-level="0">LUMORA<span>HEALTH</span></a>
+  <nav class="gnb" aria-label="main">
+    <ul>
+      <li class="gnb-item"><button type="button" aria-expanded="false" data-nav-id="products" data-nav-level="1">Products &amp; Solutions</button><ul class="sub"><li><a href="products/ultrasound.html" data-nav-id="ultrasound" data-nav-level="2">Ultrasound Systems</a></li><li><a href="products/radiography.html" data-nav-id="radiography" data-nav-level="2">Digital Radiography</a></li></ul></li>
+      <li class="gnb-item"><a href="resources.html" data-nav-id="resources" data-nav-level="1">Resources</a></li>
+      <li class="gnb-item"><a href="news.html" data-nav-id="news" data-nav-level="1">News &amp; Events</a></li>
+      <li class="gnb-item"><a href="https://support.example.com/" data-nav-id="support" data-nav-level="1">Support</a></li>
+      <li class="gnb-item"><a class="btn primary sm" href="contact.html" data-nav-id="contact" data-nav-level="1" data-cta-id="contact_cta" data-cta-location="gnb">Contact Us</a></li>
+    </ul>
+  </nav>
+  <div class="utils">
+    <button type="button" class="search-toggle" aria-label="Search">🔍</button>
+    <button type="button" class="login-toggle" data-label-in="Log in (demo)" data-label-out="Log out (demo)">Log in (demo)</button>
+    <a class="country" href="../kr/resources.html" hreflang="ko">🌐 대한민국 (한국어)</a>
+    <button type="button" class="burger" aria-label="menu">☰</button>
+  </div>
+  <form class="search-layer" action="search.html" method="get" role="search">
+    <input type="search" name="q" placeholder="What are you looking for?"><button class="btn primary" type="submit">Search</button>
+  </form>
+</header>
+<main>
+<section class="page-head wrap"><h1>Resources</h1><p>Brochures, disinfection guides, user manuals and clinical white papers.</p></section>
+<section class="wrap"><ul class="res-list"><li><span>LUX U20 Brochure</span><a class="btn ghost sm" href="../files/catalog-lux-u20.pdf">Download (PDF)</a></li><li><span>Transducer Cleaning &amp; Disinfection Guide</span><a class="btn ghost sm" href="../files/disinfection-guide.pdf">Download (PDF)</a></li><li><span>LUX U20 User Manual (external manual portal)</span><a class="btn ghost sm" href="https://manuals.example.com/lux-u20" target="_blank" rel="noopener">Download ↗</a></li><li><span>[White Paper] AI-assisted Liver Lesion Detection</span><button type="button" class="btn primary sm" data-gated data-file="../files/whitepaper-ai-liver.pdf" data-content-id="wp_ai_liver_2026">Download 🔒</button></li></ul></section>
+<div id="gate-modal" class="modal" hidden role="dialog"><div class="modal-box">
+<button type="button" class="close" data-close-modal aria-label="close">×</button>
+<h2>Download White Paper</h2><p>Complete the form to access this content.</p>
+<form id="gate-form" novalidate><label class="field"><span>First name <i>*</i></span><input name="first_name" required></label><label class="field"><span>Last name <i>*</i></span><input name="last_name" required></label><label class="field"><span>Business email <i>*</i></span><input type="email" name="email" required></label>
+<label class="field"><span>Organization type <i>*</i></span><select name="org_type" required><option value="">Select</option><option value="hospital">Hospital / IDN</option><option value="clinic">Clinic / Imaging center</option><option value="dealer">Dealer / Distributor</option><option value="other">Other</option></select></label>
+<label class="chk field"><input type="checkbox" name="agree" required> I agree to the Privacy Policy. (required)</label>
+<button class="btn primary" type="submit">Download</button></form></div></div>
+</main>
+<footer class="site-footer">
+  <div class="cols">
+    <div><b>Products &amp; Solutions</b><a href="products/ultrasound.html">Ultrasound Systems</a><a href="products/radiography.html">Digital Radiography</a></div>
+    <div><b>Resources</b><a href="resources.html">Resources</a><a href="news.html">News &amp; Events</a><a href="contact.html">Contact Us</a></div>
+    <div><b>Family Sites</b><a href="https://imaging.example.com/">Lumora Imaging</a><a href="https://vet.example.com/">Lumora Vet</a><a href="https://academy.example.org/">Lumora Academy</a></div>
+    <div class="nl"><b>Newsletter</b><p>Get product news and clinical insights.</p><a class="btn primary" href="newsletter.html">Join</a></div>
+  </div>
+  <div class="legal">
+    <a href="privacy.html">Privacy Policy</a><a href="#">Terms of Use</a><a href="#" data-open-consent>Cookie Preferences</a><a href="#" data-open-consent>Do Not Sell or Share My Personal Information</a>
+    <span class="social"><a href="https://www.linkedin.com/">in</a><a href="https://www.youtube.com/">▶</a><a href="https://x.com/">𝕏</a></span>
+    <p>© 2026 Lumora Health (fictional brand · tagging sandbox)</p>
+  </div>
+</footer>
+<div class="consent-banner" hidden role="dialog" aria-label="cookie consent">
+  <p>We use cookies to improve your experience and for analytics and advertising. By continuing, you accept our use of cookies. You can opt out of the sale or sharing of your personal information at any time.</p><div class="btns"><button type="button" class="btn ghost" data-consent="open_settings">Do Not Sell or Share My Personal Information</button><button type="button" class="btn primary" data-consent="acknowledge">OK</button></div>
+</div>
+<div class="consent-modal modal" hidden role="dialog">
+  <div class="modal-box">
+    <h2>Your Privacy Choices</h2>
+    <p class="gpc-note" hidden>Global Privacy Control (GPC) signal detected. Sale/sharing has been turned off automatically.</p>
+    <label class="chk"><input type="checkbox" checked disabled> Strictly necessary (always on)</label>
+    <label class="chk"><input type="checkbox" name="c_analytics"> Analytics cookies</label>
+    <label class="chk"><input type="checkbox" name="c_ads"> Sale/sharing for targeted advertising</label>
+    <button type="button" class="btn primary" data-consent="save_settings">Save choices</button>
+  </div>
+</div>
+<script src="../assets/site.js"></script>
+</body>
+</html>

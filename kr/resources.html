@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>자료실 | Lumora Health KR</title>
+<link rel="alternate" hreflang="en" href="../us/resources.html">
+<link rel="stylesheet" href="../assets/style.css">
+<!-- ① 실습 설정 -->
+<script src="../assets/config.js"></script>
+<!-- ② 서버(CMS)가 렌더링하는 페이지 정보: dataLayer 값의 출처 -->
+<script>window.PAGE_META = { page_type: "resource", page_category: "resources", site: "kr" };</script>
+<!-- ③ Consent 기본값 → page_context push → GTM 로드 (순서 중요) -->
+<script src="../assets/head.js"></script>
+</head>
+<body class="site-kr">
+<div class="sandbox-notice">⚠ 실습용 가상 사이트입니다. 실제 기업·제품과 무관하며 입력값은 어디에도 전송되지 않습니다.</div>
+<header class="site-header">
+  <a class="logo" href="index.html" data-nav-id="logo" data-nav-level="0">LUMORA<span>HEALTH</span></a>
+  <nav class="gnb" aria-label="main">
+    <ul>
+      <li class="gnb-item"><button type="button" aria-expanded="false" data-nav-id="products" data-nav-level="1">제품</button><ul class="sub"><li><a href="products/ultrasound.html" data-nav-id="ultrasound" data-nav-level="2">초음파</a></li><li><a href="products/radiography.html" data-nav-id="radiography" data-nav-level="2">디지털 엑스레이</a></li></ul></li>
+      <li class="gnb-item"><a href="resources.html" data-nav-id="resources" data-nav-level="1">자료실</a></li>
+      <li class="gnb-item"><a href="news.html" data-nav-id="news" data-nav-level="1">뉴스·이벤트</a></li>
+      <li class="gnb-item"><a href="https://support.example.com/" data-nav-id="support" data-nav-level="1">고객지원</a></li>
+      <li class="gnb-item"><a class="btn primary sm" href="contact.html" data-nav-id="contact" data-nav-level="1" data-cta-id="contact_cta" data-cta-location="gnb">문의하기</a></li>
+    </ul>
+  </nav>
+  <div class="utils">
+    <button type="button" class="search-toggle" aria-label="검색">🔍</button>
+    <button type="button" class="login-toggle" data-label-in="로그인(데모)" data-label-out="로그아웃(데모)">로그인(데모)</button>
+    <a class="country" href="../us/resources.html" hreflang="en">🌐 United States (English)</a>
+    <button type="button" class="burger" aria-label="menu">☰</button>
+  </div>
+  <form class="search-layer" action="search.html" method="get" role="search">
+    <input type="search" name="q" placeholder="무엇을 찾으세요?"><button class="btn primary" type="submit">검색</button>
+  </form>
+</header>
+<main>
+<section class="page-head wrap"><h1>자료실</h1><p>제품 카탈로그, 소독 가이드, 사용자 매뉴얼, 임상 백서를 내려받을 수 있습니다.</p></section>
+<section class="wrap"><ul class="res-list"><li><span>LUX U20 제품 카탈로그</span><a class="btn ghost sm" href="../files/catalog-lux-u20.pdf">다운로드 (PDF)</a></li><li><span>프로브 세척·소독 가이드</span><a class="btn ghost sm" href="../files/disinfection-guide.pdf">다운로드 (PDF)</a></li><li><span>LUX U20 사용자 매뉴얼 (외부 매뉴얼 포털)</span><a class="btn ghost sm" href="https://manuals.example.com/lux-u20" target="_blank" rel="noopener">다운로드 ↗</a></li><li><span>[백서] AI 기반 간 병변 검출 임상 연구</span><button type="button" class="btn primary sm" data-gated data-file="../files/whitepaper-ai-liver.pdf" data-content-id="wp_ai_liver_2026">다운로드 🔒</button></li></ul></section>
+<div id="gate-modal" class="modal" hidden role="dialog"><div class="modal-box">
+<button type="button" class="close" data-close-modal aria-label="close">×</button>
+<h2>백서 다운로드</h2><p>아래 정보를 입력하면 자료를 내려받을 수 있습니다.</p>
+<form id="gate-form" novalidate><label class="field"><span>이름 <i>*</i></span><input name="name" required></label><label class="field"><span>이메일 <i>*</i></span><input type="email" name="email" required></label>
+<label class="field"><span>기관 유형 <i>*</i></span><select name="org_type" required><option value="">선택하세요</option><option value="hospital">종합병원</option><option value="clinic">의원</option><option value="dealer">대리점</option><option value="other">기타</option></select></label>
+<label class="chk field"><input type="checkbox" name="agree" required> [필수] 개인정보 수집·이용에 동의합니다.</label>
+<button class="btn primary" type="submit">다운로드</button></form></div></div>
+</main>
+<footer class="site-footer">
+  <div class="cols">
+    <div><b>제품</b><a href="products/ultrasound.html">초음파</a><a href="products/radiography.html">디지털 엑스레이</a></div>
+    <div><b>자료실</b><a href="resources.html">자료실</a><a href="news.html">뉴스·이벤트</a><a href="contact.html">문의하기</a></div>
+    <div><b>패밀리 사이트</b><a href="https://imaging.example.com/">Lumora Imaging</a><a href="https://vet.example.com/">Lumora Vet</a><a href="https://academy.example.org/">Lumora Academy</a></div>
+    <div class="nl"><b>뉴스레터 구독</b><p>신제품·학술 소식을 이메일로 받아보세요.</p><form class="newsletter-form" data-async novalidate><label class="field"><span class="sr">이메일</span><input type="email" name="email" placeholder="email@example.com" required></label><label class="chk field"><input type="checkbox" name="agree" required> [필수] 개인정보 수집·이용에 동의합니다.</label><button class="btn primary" type="submit">구독하기</button></form></div>
+  </div>
+  <div class="legal">
+    <a href="privacy.html">개인정보처리방침</a><a href="#">이용약관</a><a href="#" data-open-consent>쿠키 설정</a>
+    <span class="social"><a href="https://www.linkedin.com/">in</a><a href="https://www.youtube.com/">▶</a><a href="https://x.com/">𝕏</a></span>
+    <p>© 2026 Lumora Health (가상 브랜드 · 태깅 실습용)</p>
+  </div>
+</footer>
+<div class="consent-banner" hidden role="dialog" aria-label="cookie consent">
+  <p>루모라헬스와 파트너사는 쿠키 및 유사 기술을 사용합니다. 필수 쿠키는 항상 사용되며, 분석(Google Analytics) 및 광고 쿠키는 동의한 경우에만 사용됩니다.</p><div class="btns"><button type="button" class="btn ghost" data-consent="deny_all">거부</button><button type="button" class="btn ghost" data-consent="open_settings">설정</button><button type="button" class="btn primary" data-consent="accept_all">모두 동의</button></div>
+</div>
+<div class="consent-modal modal" hidden role="dialog">
+  <div class="modal-box">
+    <h2>쿠키 설정</h2>
+    <p class="gpc-note" hidden></p>
+    <label class="chk"><input type="checkbox" checked disabled> 필수 쿠키 (항상 사용)</label>
+    <label class="chk"><input type="checkbox" name="c_analytics"> 분석 쿠키</label>
+    <label class="chk"><input type="checkbox" name="c_ads"> 광고·마케팅 쿠키</label>
+    <button type="button" class="btn primary" data-consent="save_settings">저장</button>
+  </div>
+</div>
+<script src="../assets/site.js"></script>
+</body>
+</html>
