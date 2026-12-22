@@ -63,7 +63,10 @@
       slides.forEach(function (s, i) { s.classList.toggle('active', i === idx); });
       $all('.hero-dots button').forEach(function (d, i) { d.classList.toggle('active', i === idx); });
     }
-    function auto() { clearInterval(timer); timer = setInterval(function () { show(idx + 1); }, 5000); }
+    var paused = false, hero = $('.hero');
+    function auto() { clearInterval(timer); if (!paused) timer = setInterval(function () { show(idx + 1); }, 6000); if (hero) { hero.classList.remove('run'); void hero.offsetWidth; if (!paused) hero.classList.add('run'); } }
+    var pauseBtn = $('.hero-pause');
+    if (pauseBtn) pauseBtn.addEventListener('click', function () { paused = !paused; pauseBtn.classList.toggle('on', paused); auto(); });
     $all('.hero-dots button').forEach(function (d, i) { d.addEventListener('click', function () { show(i); auto(); }); });
     var prev = $('.hero-prev'), next = $('.hero-next');
     if (prev) prev.addEventListener('click', function () { show(idx - 1); auto(); });
@@ -263,6 +266,29 @@
   }
   $all('[data-open-consent]').forEach(function (a) {
     a.addEventListener('click', function (e) { e.preventDefault(); $('.consent-modal').hidden = false; syncConsentModal(); });
+  });
+
+  /* ---------------- 화면 UI 전용 (dataLayer 와 무관) ---------------- */
+  var header = $('.site-header');
+  function onScroll() { if (header) header.classList.toggle('scrolled', window.scrollY > 10); }
+  window.addEventListener('scroll', onScroll); onScroll();
+  document.addEventListener('click', function (ev) {          // 메가 메뉴 바깥 클릭 시 닫기
+    if (!ev.target.closest('.gnb-item')) $all('.gnb-item.open').forEach(function (li) { li.classList.remove('open'); });
+  });
+  document.addEventListener('keydown', function (ev) {
+    if (ev.key === 'Escape') { $all('.gnb-item.open').forEach(function (li) { li.classList.remove('open'); }); if (searchLayer) searchLayer.classList.remove('open'); }
+  });
+  $all('[data-lineup]').forEach(function (b) {                // 홈 제품 라인업 탭
+    b.addEventListener('click', function () {
+      $all('[data-lineup]').forEach(function (x) { x.classList.toggle('active', x === b); });
+      $all('[data-lineup-panel]').forEach(function (p) { p.hidden = p.dataset.lineupPanel !== b.dataset.lineup; });
+    });
+  });
+  $all('[data-rfilter]').forEach(function (b) {               // 자료실 유형 칩
+    b.addEventListener('click', function () {
+      $all('[data-rfilter]').forEach(function (x) { x.classList.toggle('active', x === b); });
+      $all('.res-card').forEach(function (c) { c.style.display = (b.dataset.rfilter === 'all' || c.dataset.rtype === b.dataset.rfilter) ? '' : 'none'; });
+    });
   });
 
   /* ---------------- 토스트 ---------------- */

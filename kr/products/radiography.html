@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>디지털 엑스레이 | Lumora Health KR</title>
 <link rel="alternate" hreflang="en" href="../../us/products/radiography.html">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
 <link rel="stylesheet" href="../../assets/style.css">
 <!-- ① 실습 설정 -->
 <script src="../../assets/config.js"></script>
@@ -13,59 +14,70 @@
 <!-- ③ Consent 기본값 → page_context push → GTM 로드 (순서 중요) -->
 <script src="../../assets/head.js"></script>
 </head>
-<body class="site-kr">
-<div class="sandbox-notice">⚠ 실습용 가상 사이트입니다. 실제 기업·제품과 무관하며 입력값은 어디에도 전송되지 않습니다.</div>
+<body class="site-kr page-product_list">
+<div class="sandbox-notice">⚠ 실습용 가상 사이트 · 실제 기업·제품과 무관 · 입력값은 전송되지 않습니다</div>
 <header class="site-header">
-  <a class="logo" href="../index.html" data-nav-id="logo" data-nav-level="0">LUMORA<span>HEALTH</span></a>
+ <div class="hd-inner">
+  <a class="logo" href="../index.html" data-nav-id="logo" data-nav-level="0"><svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="#0f766e"/><path d="M6 17c3 0 3-6 6-6s3 10 6 10 3-8 6-8h2" stroke="#fff" stroke-width="2.4" fill="none" stroke-linecap="round"/></svg><span>LUMORA<b>HEALTH</b></span></a>
   <nav class="gnb" aria-label="main">
     <ul>
-      <li class="gnb-item"><button type="button" aria-expanded="false" data-nav-id="products" data-nav-level="1">제품</button><ul class="sub"><li><a href="../products/ultrasound.html" data-nav-id="ultrasound" data-nav-level="2">초음파</a></li><li><a href="../products/radiography.html" data-nav-id="radiography" data-nav-level="2">디지털 엑스레이</a></li></ul></li>
+      <li class="gnb-item has-mega"><button type="button" aria-expanded="false" data-nav-id="products" data-nav-level="1">제품 <svg class="ico" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+        <div class="mega"><div class="mega-inner"><div class="mega-col"><a class="mega-cat" href="../products/ultrasound.html" data-nav-id="ultrasound" data-nav-level="2">초음파 <svg class="ico" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><ul><li><a href="../products/ultrasound/lux-u20.html" data-nav-id="lux-u20" data-nav-level="3">LUX U20</a></li><li><a href="../products/ultrasound/lux-u8.html" data-nav-id="lux-u8" data-nav-level="3">LUX U8</a></li><li><a href="../products/ultrasound/lux-u5.html" data-nav-id="lux-u5" data-nav-level="3">LUX U5</a></li><li><a href="../products/ultrasound/lux-w20.html" data-nav-id="lux-w20" data-nav-level="3">LUX W20</a></li><li><a href="../products/ultrasound/lux-w10.html" data-nav-id="lux-w10" data-nav-level="3">LUX W10</a></li><li><a href="../products/ultrasound/lux-w8.html" data-nav-id="lux-w8" data-nav-level="3">LUX W8</a></li><li><a href="../products/ultrasound/lux-p5.html" data-nav-id="lux-p5" data-nav-level="3">LUX P5</a></li><li><a href="../products/ultrasound/lux-p3.html" data-nav-id="lux-p3" data-nav-level="3">LUX P3</a></li></ul></div><div class="mega-col"><a class="mega-cat" href="../products/radiography.html" data-nav-id="radiography" data-nav-level="2">디지털 엑스레이 <svg class="ico" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><ul><li><a href="../products/radiography/lux-dr85.html" data-nav-id="lux-dr85" data-nav-level="3">LUX DR85</a></li><li><a href="../products/radiography/lux-dr60.html" data-nav-id="lux-dr60" data-nav-level="3">LUX DR60</a></li><li><a href="../products/radiography/lux-m85.html" data-nav-id="lux-m85" data-nav-level="3">LUX M85</a></li><li><a href="../products/radiography/lux-m60.html" data-nav-id="lux-m60" data-nav-level="3">LUX M60</a></li></ul></div><div class="mega-col"><a class="mega-cat" href="../products/ct.html" data-nav-id="ct" data-nav-level="2">CT <svg class="ico" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><ul><li><a href="../products/ct/lux-ct64.html" data-nav-id="lux-ct64" data-nav-level="3">LUX CT64</a></li><li><a href="../products/ct/lux-ct-neuro.html" data-nav-id="lux-ct-neuro" data-nav-level="3">LUX CT Neuro</a></li></ul></div><a class="mega-feature" href="../products/ultrasound/lux-u20.html" data-nav-id="mega_feature_lux-u20" data-nav-level="2"><img src="../../assets/img/devices/us-cart.svg" alt=""><span class="eyebrow">NEW</span><b>LUX U20</b><span>AI 보조 기능을 갖춘 프리미엄 범용 초음파 진단기</span></a></div></div></li>
+      <li class="gnb-item has-mega"><button type="button" aria-expanded="false" data-nav-id="solutions" data-nav-level="1">임상 솔루션 <svg class="ico" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+        <div class="mega"><div class="mega-inner"><ul class="mega-sol"><li><a href="../products/ultrasound.html?area=general_imaging" data-nav-id="solution_general_imaging" data-nav-level="2">일반 영상의학<small>복부·근골격·혈관 검사</small></a></li><li><a href="../products/ultrasound.html?area=womens_health" data-nav-id="solution_womens_health" data-nav-level="2">산부인과<small>태아·부인과 검사</small></a></li><li><a href="../products/ultrasound.html?area=point_of_care" data-nav-id="solution_point_of_care" data-nav-level="2">현장진료<small>응급실·병동·마취과</small></a></li><li><a href="../products/radiography.html?area=room" data-nav-id="solution_room" data-nav-level="2">디지털 엑스레이<small>흉부·근골격 촬영</small></a></li><li><a href="../products/ct.html?area=mobile_ct" data-nav-id="solution_mobile_ct" data-nav-level="2">이동형 CT<small>수술실·중환자실</small></a></li></ul></div></div></li>
       <li class="gnb-item"><a href="../resources.html" data-nav-id="resources" data-nav-level="1">자료실</a></li>
       <li class="gnb-item"><a href="../news.html" data-nav-id="news" data-nav-level="1">뉴스·이벤트</a></li>
       <li class="gnb-item"><a href="https://support.example.com/" data-nav-id="support" data-nav-level="1">고객지원</a></li>
-      <li class="gnb-item"><a class="btn primary sm" href="../contact.html" data-nav-id="contact" data-nav-level="1" data-cta-id="contact_cta" data-cta-location="gnb">문의하기</a></li>
     </ul>
   </nav>
   <div class="utils">
-    <button type="button" class="search-toggle" aria-label="검색">🔍</button>
+    <button type="button" class="icon-btn search-toggle" aria-label="검색"><svg class="ico" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg></button>
     <button type="button" class="login-toggle" data-label-in="로그인(데모)" data-label-out="로그아웃(데모)">로그인(데모)</button>
-    <a class="country" href="../../us/products/radiography.html" hreflang="en">🌐 United States (English)</a>
-    <button type="button" class="burger" aria-label="menu">☰</button>
+    <a class="country" href="../../us/products/radiography.html" hreflang="en"><svg class="ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg> US</a>
+    <a class="btn primary sm hd-cta" href="../contact.html" data-nav-id="contact" data-nav-level="1" data-cta-id="contact_cta" data-cta-location="gnb">문의하기</a>
+    <button type="button" class="icon-btn burger" aria-label="menu"><svg class="ico" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
   </div>
+ </div>
   <form class="search-layer" action="../search.html" method="get" role="search">
-    <input type="search" name="q" placeholder="무엇을 찾으세요?"><button class="btn primary" type="submit">검색</button>
+    <div class="sl-inner"><svg class="ico" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input type="search" name="q" placeholder="제품명, 자료, 키워드를 검색하세요"><button class="btn primary" type="submit">검색</button></div>
   </form>
 </header>
 <main>
-<nav class="breadcrumb wrap"><a href="../index.html">Home</a> › 디지털 엑스레이</nav>
-<section class="page-head wrap"><h1>디지털 엑스레이</h1></section>
-<section class="wrap"><div class="filter-bar"><button type="button" data-filter="all">전체</button><button type="button" data-filter="room">고정형</button><button type="button" data-filter="mobile">이동형</button></div><p class="muted"><span class="result-count"></span> 개 제품</p>
-<div class="grid products"><article class="product-card" data-areas="room"><a href="../products/radiography/lux-dr85.html" data-product-id="lux-dr85" data-product-category="radiography" data-product-name="LUX DR85"><div class="thumb thumb-radiography">LUX DR85</div><h3>LUX DR85</h3><p>천장형 디지털 엑스레이 시스템</p><span class="link">자세히 보기 →</span></a></article><article class="product-card" data-areas="mobile"><a href="../products/radiography/lux-m85.html" data-product-id="lux-m85" data-product-category="radiography" data-product-name="LUX M85"><div class="thumb thumb-radiography">LUX M85</div><h3>LUX M85</h3><p>이동형 디지털 엑스레이</p><span class="link">자세히 보기 →</span></a></article></div></section>
+<section class="page-hero"><div class="wrap ph-inner"><div class="ph-text"><nav class="breadcrumb"><a href="../index.html">홈</a> / 제품 / 디지털 엑스레이</nav><h1>디지털 엑스레이</h1><p>저선량 고화질 영상과 자동화된 워크플로로 촬영실의 효율을 높입니다.</p></div><div class="ph-art"><img class="ph-scan" src="../../assets/img/scan-xray.jpg" alt=""><img class="ph-device" src="../../assets/img/devices/dr-room.svg" alt=""></div></div></section>
+<section class="sec wrap"><div class="list-bar"><div class="filter-bar"><button type="button" data-filter="all">전체</button><button type="button" data-filter="room">고정형</button><button type="button" data-filter="mobile">이동형</button></div><p class="muted"><b class="result-count"></b> 개 제품</p></div>
+<div class="grid products"><article class="product-card" data-areas="room"><a href="../products/radiography/lux-dr85.html" data-product-id="lux-dr85" data-product-category="radiography" data-product-name="LUX DR85"><div class="pc-img"><span class="tier tier-premium">Premium</span><img src="../../assets/img/devices/dr-room.svg" alt="LUX DR85" loading="lazy"></div><div class="pc-body"><span class="pc-cat">고정형</span><h3>LUX DR85</h3><p>천장형 디지털 엑스레이 시스템</p><span class="link">자세히 보기 <svg class="ico" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div></a></article><article class="product-card" data-areas="room"><a href="../products/radiography/lux-dr60.html" data-product-id="lux-dr60" data-product-category="radiography" data-product-name="LUX DR60"><div class="pc-img"><span class="tier tier-mid">Mid-range</span><img src="../../assets/img/devices/dr-room.svg" alt="LUX DR60" loading="lazy"></div><div class="pc-body"><span class="pc-cat">고정형</span><h3>LUX DR60</h3><p>공간 효율형 고정식 디지털 엑스레이</p><span class="link">자세히 보기 <svg class="ico" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div></a></article><article class="product-card" data-areas="mobile"><a href="../products/radiography/lux-m85.html" data-product-id="lux-m85" data-product-category="radiography" data-product-name="LUX M85"><div class="pc-img"><span class="tier tier-premium">Premium</span><img src="../../assets/img/devices/dr-mobile.svg" alt="LUX M85" loading="lazy"></div><div class="pc-body"><span class="pc-cat">이동형</span><h3>LUX M85</h3><p>이동형 디지털 엑스레이</p><span class="link">자세히 보기 <svg class="ico" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div></a></article><article class="product-card" data-areas="mobile"><a href="../products/radiography/lux-m60.html" data-product-id="lux-m60" data-product-category="radiography" data-product-name="LUX M60"><div class="pc-img"><span class="tier tier-mid">Mid-range</span><img src="../../assets/img/devices/dr-mobile.svg" alt="LUX M60" loading="lazy"></div><div class="pc-body"><span class="pc-cat">이동형</span><h3>LUX M60</h3><p>병동 순회용 경량 이동형 엑스레이</p><span class="link">자세히 보기 <svg class="ico" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div></a></article></div></section>
+<section class="cta-band slim"><div class="wrap cta-inner"><div><h2>도입을 검토 중이신가요?</h2></div><a class="btn light" href="../contact.html" data-cta-id="contact_cta" data-cta-location="plp_band">문의하기 <svg class="ico" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></section>
 </main>
 <footer class="site-footer">
-  <div class="cols">
-    <div><b>제품</b><a href="../products/ultrasound.html">초음파</a><a href="../products/radiography.html">디지털 엑스레이</a></div>
-    <div><b>자료실</b><a href="../resources.html">자료실</a><a href="../news.html">뉴스·이벤트</a><a href="../contact.html">문의하기</a></div>
-    <div><b>패밀리 사이트</b><a href="https://imaging.example.com/">Lumora Imaging</a><a href="https://vet.example.com/">Lumora Vet</a><a href="https://academy.example.org/">Lumora Academy</a></div>
-    <div class="nl"><b>뉴스레터 구독</b><p>신제품·학술 소식을 이메일로 받아보세요.</p><form class="newsletter-form" data-async novalidate><label class="field"><span class="sr">이메일</span><input type="email" name="email" placeholder="email@example.com" required></label><label class="chk field"><input type="checkbox" name="agree" required> [필수] 개인정보 수집·이용에 동의합니다.</label><button class="btn primary" type="submit">구독하기</button></form></div>
+  <div class="ft-top">
+    <div class="ft-brand"><a class="logo light" href="../index.html"><svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="#0f766e"/><path d="M6 17c3 0 3-6 6-6s3 10 6 10 3-8 6-8h2" stroke="#fff" stroke-width="2.4" fill="none" stroke-linecap="round"/></svg><span>LUMORA<b>HEALTH</b></span></a>
+      <div class="nl"><b>뉴스레터 구독</b><p>신제품·학술 소식을 이메일로 받아보세요.</p><form class="newsletter-form" data-async novalidate><div class="nl-row"><label class="field"><span class="sr">이메일</span><input type="email" name="email" placeholder="email@example.com" required></label><button class="btn primary" type="submit">구독하기</button></div><label class="chk field"><input type="checkbox" name="agree" required> [필수] 개인정보 수집·이용에 동의합니다.</label></form></div></div>
+    <div class="ft-col"><b>제품</b><a href="../products/ultrasound.html">초음파</a><a href="../products/radiography.html">디지털 엑스레이</a><a href="../products/ct.html">CT</a></div>
+    <div class="ft-col"><b>자료실</b><a href="../resources.html">자료실</a><a href="../news.html">뉴스·이벤트</a><a href="../contact.html">문의하기</a></div>
+    <div class="ft-col"><b>고객지원</b><a href="https://support.example.com/">서비스 안내</a><a href="https://support.example.com/">사이버 보안</a><a href="https://support.example.com/">사용자 매뉴얼</a></div>
+    <div class="ft-col"><b>회사</b><a href="https://about.example.com/">회사 소개</a><a href="https://about.example.com/">채용</a><a href="https://about.example.com/">윤리경영</a></div>
+  </div>
+  <div class="ft-mid">
+    <details class="ft-drop"><summary>패밀리 사이트 <svg class="ico" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><div><a href="https://imaging.example.com/">Lumora Imaging</a><a href="https://vet.example.com/">Lumora Vet</a><a href="https://academy.example.org/">Lumora Academy</a></div></details>
+    <details class="ft-drop"><summary><svg class="ico" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg> 대한민국 <svg class="ico" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><div><a href="../../kr/products/radiography.html">대한민국 (한국어)</a><a href="../../us/products/radiography.html">United States (English)</a></div></details>
+    <span class="social"><a href="https://www.linkedin.com/" aria-label="LinkedIn">in</a><a href="https://www.youtube.com/" aria-label="YouTube">▶</a><a href="https://x.com/" aria-label="X">𝕏</a></span>
   </div>
   <div class="legal">
-    <a href="../privacy.html">개인정보처리방침</a><a href="#">이용약관</a><a href="#" data-open-consent>쿠키 설정</a>
-    <span class="social"><a href="https://www.linkedin.com/">in</a><a href="https://www.youtube.com/">▶</a><a href="https://x.com/">𝕏</a></span>
-    <p>© 2026 Lumora Health (가상 브랜드 · 태깅 실습용)</p>
+    <a href="../privacy.html"><b>개인정보처리방침</b></a><a href="#">이용약관</a><a href="#" data-open-consent>쿠키 설정</a>
+    <p>© 2026 Lumora Health. 가상 브랜드 · 태깅 실습용 사이트</p>
   </div>
 </footer>
 <div class="consent-banner" hidden role="dialog" aria-label="cookie consent">
-  <p>루모라헬스와 파트너사는 쿠키 및 유사 기술을 사용합니다. 필수 쿠키는 항상 사용되며, 분석(Google Analytics) 및 광고 쿠키는 동의한 경우에만 사용됩니다.</p><div class="btns"><button type="button" class="btn ghost" data-consent="deny_all">거부</button><button type="button" class="btn ghost" data-consent="open_settings">설정</button><button type="button" class="btn primary" data-consent="accept_all">모두 동의</button></div>
+  <div class="cb-text"><b>쿠키 사용 안내</b><p>루모라헬스와 파트너사는 쿠키 및 유사 기술을 사용합니다. 필수 쿠키는 항상 사용되며, 분석(Google Analytics) 및 광고 쿠키는 동의한 경우에만 사용됩니다.</p></div><div class="btns"><button type="button" class="btn outline" data-consent="deny_all">거부</button><button type="button" class="btn outline" data-consent="open_settings">설정</button><button type="button" class="btn primary" data-consent="accept_all">모두 동의</button></div>
 </div>
 <div class="consent-modal modal" hidden role="dialog">
   <div class="modal-box">
     <h2>쿠키 설정</h2>
     <p class="gpc-note" hidden></p>
-    <label class="chk"><input type="checkbox" checked disabled> 필수 쿠키 (항상 사용)</label>
-    <label class="chk"><input type="checkbox" name="c_analytics"> 분석 쿠키</label>
-    <label class="chk"><input type="checkbox" name="c_ads"> 광고·마케팅 쿠키</label>
-    <button type="button" class="btn primary" data-consent="save_settings">저장</button>
+    <label class="chk switch"><input type="checkbox" checked disabled> 필수 쿠키 (항상 사용)</label>
+    <label class="chk switch"><input type="checkbox" name="c_analytics"> 분석 쿠키</label>
+    <label class="chk switch"><input type="checkbox" name="c_ads"> 광고·마케팅 쿠키</label>
+    <button type="button" class="btn primary block" data-consent="save_settings">저장</button>
   </div>
 </div>
 <script src="../../assets/site.js"></script>
